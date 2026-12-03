@@ -1,0 +1,136 @@
+{
+  "thresholds": {
+    "length": [
+      6,
+      12
+    ],
+    "score": [
+      0.075,
+      0.9850000000000001
+    ]
+  },
+  "results": [
+    {
+      "policy": "Always small",
+      "cost": 1.0,
+      "expected_success": 0.5863614300449742,
+      "small": 1920,
+      "medium": 0,
+      "large": 0
+    },
+    {
+      "policy": "Always medium",
+      "cost": 3.0,
+      "expected_success": 0.793355568483449,
+      "small": 0,
+      "medium": 1920,
+      "large": 0
+    },
+    {
+      "policy": "Always large",
+      "cost": 10.0,
+      "expected_success": 0.9328203456312777,
+      "small": 0,
+      "medium": 0,
+      "large": 1920
+    },
+    {
+      "policy": "Length only",
+      "cost": 3.9911458333333334,
+      "expected_success": 0.8071599995727394,
+      "small": 263,
+      "medium": 1310,
+      "large": 347
+    },
+    {
+      "policy": "Feature score",
+      "cost": 3.996875,
+      "expected_success": 0.8219665384775701,
+      "small": 23,
+      "medium": 1617,
+      "large": 280
+    },
+    {
+      "policy": "Random matched mix",
+      "cost": 3.996875,
+      "expected_success": 0.8117662715603207,
+      "small": 23,
+      "medium": 1617,
+      "large": 280
+    }
+  ],
+  "sensitivity": [
+    {
+      "budget": 2,
+      "policy": "length",
+      "cost": 2.0864583333333333,
+      "expected_success": 0.7153165122513927
+    },
+    {
+      "budget": 2,
+      "policy": "score",
+      "cost": 2.0,
+      "expected_success": 0.7304074629128711
+    },
+    {
+      "budget": 3,
+      "policy": "length",
+      "cost": 3.0,
+      "expected_success": 0.793355568483449
+    },
+    {
+      "budget": 3,
+      "policy": "score",
+      "cost": 3.0,
+      "expected_success": 0.793355568483449
+    },
+    {
+      "budget": 4,
+      "policy": "length",
+      "cost": 3.9911458333333334,
+      "expected_success": 0.8071599995727394
+    },
+    {
+      "budget": 4,
+      "policy": "score",
+      "cost": 3.996875,
+      "expected_success": 0.8219665384775701
+    },
+    {
+      "budget": 5,
+      "policy": "length",
+      "cost": 4.866145833333333,
+      "expected_success": 0.831716169587791
+    },
+    {
+      "budget": 5,
+      "policy": "score",
+      "cost": 4.913541666666666,
+      "expected_success": 0.8497772365894019
+    },
+    {
+      "budget": 6,
+      "policy": "length",
+      "cost": 5.866145833333333,
+      "expected_success": 0.8438818331357146
+    },
+    {
+      "budget": 6,
+      "policy": "score",
+      "cost": 5.788541666666666,
+      "expected_success": 0.8720418172715124
+    },
+    {
+      "budget": 8,
+      "policy": "length",
+      "cost": 7.615625,
+      "expected_success": 0.9087546952418497
+    },
+    {
+      "budget": 8,
+      "policy": "score",
+      "cost": 7.85625,
+      "expected_success": 0.9155073118445166
+    }
+  ]
+}
